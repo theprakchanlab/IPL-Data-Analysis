@@ -6,6 +6,14 @@ An exploratory cricket analytics project analysing Indian Premier League (IPL) m
 
 Using Python, Pandas and Matplotlib, this project examines team performance, player statistics, match outcomes, toss decisions and batting strategies.
 
+## Interactive Dashboard
+
+Explore the IPL Performance Analytics dashboard built using Google Looker Studio.
+
+[**View Interactive IPL Dashboard →**](https://datastudio.google.com/reporting/3a503fc9-1ac0-4dba-8e4d-6ee33044033b)
+
+The dashboard provides interactive insights into IPL team performance, player statistics, match outcomes, toss decisions and batting strategies across the 2008–2017 seasons.
+
 ## Dataset Overview
 
 | Dataset | Records | Columns |
